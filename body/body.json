@@ -1,0 +1,9 @@
+{
+      "name": "Gowtham",
+      "location": "chennai",
+      "phone": "123456789",
+      "courses": [
+        "java",
+        "selenium"
+      ]
+    }
