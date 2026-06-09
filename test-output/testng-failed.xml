@@ -3,11 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Day_8.CreateUsers">
+      <class name="DataDrivenTesting.DataDrienTest">
         <methods>
-          <include name="test_CreateUser"/>
+          <include name="LoginTest"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
         </methods>
-      </class> <!-- Day_8.CreateUsers -->
+      </class> <!-- DataDrivenTesting.DataDrienTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
